@@ -1,0 +1,21 @@
+eventId,eventDate,longitude,latitude,depth,magnitudeType,magnitude,area,derivedProvince
+543428,2023-02-06T01:17:32.000Z,37.03996,37.27728,8.6,MW,7.7,Pazarcık (Kahramanmaraş),Kahramanmaraş
+543593,2023-02-06T10:24:47.000Z,37.23097,38.078,7,MW,7.6,Elbistan (Kahramanmaraş),Kahramanmaraş
+543431,2023-02-06T01:28:16.000Z,36.91613,37.29414,6.2,MW,6.6,Nurdağı (Gaziantep),Gaziantep
+551067,2023-02-20T17:04:27.000Z,36.02007,36.02964,21.73,MW,6.4,Yayladağı (Hatay),Hatay
+658148,2025-04-23T09:49:10.000Z,28.21539,40.84373,4.91,MW,6.2,Marmara Denizi - [24.05 km] Silivri (İstanbul),İstanbul
+687395,2025-10-27T19:48:29.000Z,28.20056,39.19694,6.07,MW,6.1,Sındırgı (Balıkesir),Balıkesir
+669029,2025-08-10T16:53:46.000Z,28.06594,39.24504,12.89,MW,6.1,Sındırgı (Balıkesir),Balıkesir
+661963,2025-05-22T03:19:37.000Z,25.92759,35.70469,63.7,MW,6,Ege Denizi,N/A
+661177,2025-05-13T22:51:17.000Z,27.03981,35.28716,49,MW,6,Akdeniz - [159.91 km] Datça (Muğla),Muğla
+714694,2026-04-24T03:18:47.000Z,26.02778,35.20417,7,MW,5.9,"Ege Denizi, Girit Adası (Kriti) - [209.14 km] Datça (Muğla)",Muğla
+658153,2025-04-23T09:51:19.000Z,28.32342,40.82814,6.99,MW,5.9,Marmara Denizi - [23.88 km] Büyükçekmece (İstanbul),İstanbul
+640165,2024-10-16T07:46:31.000Z,38.80452,38.36101,10.48,MW,5.9,Kale (Malatya),Malatya
+543617,2023-02-06T12:02:11.000Z,36.47521,38.06837,17.04,MW,5.9,Göksun (Kahramanmaraş),Kahramanmaraş
+543594,2023-02-06T10:35:57.000Z,37.91213,38.17091,11.28,MW,5.9,Doğanşehir (Malatya),Malatya
+663142,2025-06-02T23:17:29.000Z,28.24901,36.6341,67.91,MW,5.8,Akdeniz - [10.43 km] Marmaris (Muğla),Muğla
+565451,2023-02-06T10:26:46.000Z,38.26811,38.32641,6.89,ML,5.8,Yeşilyurt (Malatya),Malatya
+551068,2023-02-20T17:07:34.000Z,35.97619,36.17689,6.64,MW,5.8,Samandağ (Hatay),Hatay
+542779,2023-01-28T18:14:46.000Z,44.87759,38.54772,6.49,MW,5.8,"Khoy, West Azarbaijan (İran) - [45.51 km] Başkale (Van)",Van
+543599,2023-02-06T10:51:30.000Z,38.14142,38.30275,10.4,MW,5.7,Yeşilyurt (Malatya),Malatya
+543430,2023-02-06T01:36:28.000Z,36.63409,37.12077,11.19,ML,5.7,Hasanbeyli (Osmaniye),Osmaniye
